@@ -1,0 +1,12 @@
+
+
+
+<suite name="Flipkart Suite">
+
+    <test name="Cucumber Tests">
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>

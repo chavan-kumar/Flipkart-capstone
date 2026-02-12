@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Flipkart_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Flipkart Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Flipkart_Suite" class="navigator-link ">
+                    <span>C:\Users\laksh\eclipse-workspace\Flipkart-capstone\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Flipkart_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Flipkart_Suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Flipkart_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Flipkart_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Flipkart_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Flipkart_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">35 methods,   35 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Flipkart_Suite" class="hide-methods passed suite-Flipkart_Suite"> (hide)</a> <!-- hide-methods passed suite-Flipkart_Suite -->
+                      <a href="#" panel-name="suite-Flipkart_Suite" class="show-methods passed suite-Flipkart_Suite"> (show)</a> <!-- show-methods passed suite-Flipkart_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Flipkart_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify search box is present on home page&quot;, &quot;Flipkart Home Page&quot;)">runScenario("Verify search box is present on home page", "Flipkart Home Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify cart item count is updated&quot;, &quot;Cart Module&quot;)">runScenario("Verify cart item count is updated", "Cart Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Decrease product quantity in cart&quot;, &quot;Cart Module&quot;)">runScenario("Decrease product quantity in cart", "Cart Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Sort products by Popularity&quot;, &quot;Product Sorting Module&quot;)">runScenario("Sort products by Popularity", "Product Sorting Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate to Cart page from header&quot;, &quot;Navigation Module&quot;)">runScenario("Navigate to Cart page from header", "Navigation Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify sorting reflects correctly in product list&quot;, &quot;Product Sorting Module&quot;)">runScenario("Verify sorting reflects correctly in product list", "Product Sorting Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify Flipkart home page loads successfully&quot;, &quot;Flipkart Home Page&quot;)">runScenario("Verify Flipkart home page loads successfully", "Flipkart Home Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product description section is visible&quot;, &quot;Flipkart Product Details Validation&quot;)">runScenario("Verify product description section is visible", "Flipkart Product Details Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify multiple products are displayed&quot;, &quot;Flipkart Search Functionality&quot;)">runScenario("Verify multiple products are displayed", "Flipkart Search Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Increase product quantity in cart&quot;, &quot;Cart Module&quot;)">runScenario("Increase product quantity in cart", "Cart Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Clear applied filters and verify results reset&quot;, &quot;Flipkart Product Listing Page&quot;)">runScenario("Clear applied filters and verify results reset", "Flipkart Product Listing Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify search results page is displayed&quot;, &quot;Flipkart Search Functionality&quot;)">runScenario("Verify search results page is displayed", "Flipkart Search Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify search results contain searched keyword&quot;, &quot;Flipkart Search Functionality&quot;)">runScenario("Verify search results contain searched keyword", "Flipkart Search Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Click on a product and navigate to product details page&quot;, &quot;Flipkart Product Details Validation&quot;)">runScenario("Click on a product and navigate to product details page", "Flipkart Product Details Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Apply price filter and verify filtered results&quot;, &quot;Flipkart Product Listing Page&quot;)">runScenario("Apply price filter and verify filtered results", "Flipkart Product Listing Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product is added to cart successfully&quot;, &quot;Cart Module&quot;)">runScenario("Verify product is added to cart successfully", "Cart Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product title is displayed&quot;, &quot;Flipkart Product Details Validation&quot;)">runScenario("Verify product title is displayed", "Flipkart Product Details Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product listing page displays multiple products&quot;, &quot;Flipkart Product Listing Page&quot;)">runScenario("Verify product listing page displays multiple products", "Flipkart Product Listing Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify category section is present&quot;, &quot;Flipkart Home Page&quot;)">runScenario("Verify category section is present", "Flipkart Home Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Apply brand filter and verify filtered results&quot;, &quot;Flipkart Product Listing Page&quot;)">runScenario("Apply brand filter and verify filtered results", "Flipkart Product Listing Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Sort products by Price High to Low&quot;, &quot;Product Sorting Module&quot;)">runScenario("Sort products by Price High to Low", "Product Sorting Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify empty cart message is displayed&quot;, &quot;Cart Module&quot;)">runScenario("Verify empty cart message is displayed", "Cart Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product count changes after applying filter&quot;, &quot;Flipkart Product Listing Page&quot;)">runScenario("Verify product count changes after applying filter", "Flipkart Product Listing Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate back to Home using Logo&quot;, &quot;Navigation Module&quot;)">runScenario("Navigate back to Home using Logo", "Navigation Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify user can click a product from results&quot;, &quot;Flipkart Search Functionality&quot;)">runScenario("Verify user can click a product from results", "Flipkart Search Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate to Electronics category&quot;, &quot;Navigation Module&quot;)">runScenario("Navigate to Electronics category", "Navigation Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product images are displayed&quot;, &quot;Flipkart Product Details Validation&quot;)">runScenario("Verify product images are displayed", "Flipkart Product Details Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product price is displayed&quot;, &quot;Flipkart Product Details Validation&quot;)">runScenario("Verify product price is displayed", "Flipkart Product Details Validation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate to Grocery category&quot;, &quot;Navigation Module&quot;)">runScenario("Navigate to Grocery category", "Navigation Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify login popup is displayed&quot;, &quot;Flipkart Home Page&quot;)">runScenario("Verify login popup is displayed", "Flipkart Home Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify search box accepts input&quot;, &quot;Flipkart Search Functionality&quot;)">runScenario("Verify search box accepts input", "Flipkart Search Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify banner section is present&quot;, &quot;Flipkart Home Page&quot;)">runScenario("Verify banner section is present", "Flipkart Home Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Remove product from cart&quot;, &quot;Cart Module&quot;)">runScenario("Remove product from cart", "Cart Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Sort products by Price Low to High&quot;, &quot;Product Sorting Module&quot;)">runScenario("Sort products by Price Low to High", "Product Sorting Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Flipkart_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify login popup can be closed&quot;, &quot;Flipkart Home Page&quot;)">runScenario("Verify login popup can be closed", "Flipkart Home Page")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Flipkart_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Flipkart_Suite" class="panel Flipkart_Suite">
+          <div class="suite-Flipkart_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify search box is present on home page&quot;, &quot;Flipkart Home Page&quot;)">
+                  </a> <!-- runScenario("Verify search box is present on home page", "Flipkart Home Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify search box is present on home page","Flipkart Home Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify cart item count is updated&quot;, &quot;Cart Module&quot;)">
+                  </a> <!-- runScenario("Verify cart item count is updated", "Cart Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify cart item count is updated","Cart Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Decrease product quantity in cart&quot;, &quot;Cart Module&quot;)">
+                  </a> <!-- runScenario("Decrease product quantity in cart", "Cart Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Decrease product quantity in cart","Cart Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Sort products by Popularity&quot;, &quot;Product Sorting Module&quot;)">
+                  </a> <!-- runScenario("Sort products by Popularity", "Product Sorting Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Sort products by Popularity","Product Sorting Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate to Cart page from header&quot;, &quot;Navigation Module&quot;)">
+                  </a> <!-- runScenario("Navigate to Cart page from header", "Navigation Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate to Cart page from header","Navigation Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify sorting reflects correctly in product list&quot;, &quot;Product Sorting Module&quot;)">
+                  </a> <!-- runScenario("Verify sorting reflects correctly in product list", "Product Sorting Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify sorting reflects correctly in product list","Product Sorting Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify Flipkart home page loads successfully&quot;, &quot;Flipkart Home Page&quot;)">
+                  </a> <!-- runScenario("Verify Flipkart home page loads successfully", "Flipkart Home Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify Flipkart home page loads successfully","Flipkart Home Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product description section is visible&quot;, &quot;Flipkart Product Details Validation&quot;)">
+                  </a> <!-- runScenario("Verify product description section is visible", "Flipkart Product Details Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product description section is visible","Flipkart Product Details Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify multiple products are displayed&quot;, &quot;Flipkart Search Functionality&quot;)">
+                  </a> <!-- runScenario("Verify multiple products are displayed", "Flipkart Search Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify multiple products are displayed","Flipkart Search Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Increase product quantity in cart&quot;, &quot;Cart Module&quot;)">
+                  </a> <!-- runScenario("Increase product quantity in cart", "Cart Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Increase product quantity in cart","Cart Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Clear applied filters and verify results reset&quot;, &quot;Flipkart Product Listing Page&quot;)">
+                  </a> <!-- runScenario("Clear applied filters and verify results reset", "Flipkart Product Listing Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Clear applied filters and verify results reset","Flipkart Product Listing Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify search results page is displayed&quot;, &quot;Flipkart Search Functionality&quot;)">
+                  </a> <!-- runScenario("Verify search results page is displayed", "Flipkart Search Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify search results page is displayed","Flipkart Search Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify search results contain searched keyword&quot;, &quot;Flipkart Search Functionality&quot;)">
+                  </a> <!-- runScenario("Verify search results contain searched keyword", "Flipkart Search Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify search results contain searched keyword","Flipkart Search Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Click on a product and navigate to product details page&quot;, &quot;Flipkart Product Details Validation&quot;)">
+                  </a> <!-- runScenario("Click on a product and navigate to product details page", "Flipkart Product Details Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Click on a product and navigate to product details page","Flipkart Product Details Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Apply price filter and verify filtered results&quot;, &quot;Flipkart Product Listing Page&quot;)">
+                  </a> <!-- runScenario("Apply price filter and verify filtered results", "Flipkart Product Listing Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Apply price filter and verify filtered results","Flipkart Product Listing Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product is added to cart successfully&quot;, &quot;Cart Module&quot;)">
+                  </a> <!-- runScenario("Verify product is added to cart successfully", "Cart Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product is added to cart successfully","Cart Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product title is displayed&quot;, &quot;Flipkart Product Details Validation&quot;)">
+                  </a> <!-- runScenario("Verify product title is displayed", "Flipkart Product Details Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product title is displayed","Flipkart Product Details Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product listing page displays multiple products&quot;, &quot;Flipkart Product Listing Page&quot;)">
+                  </a> <!-- runScenario("Verify product listing page displays multiple products", "Flipkart Product Listing Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product listing page displays multiple products","Flipkart Product Listing Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify category section is present&quot;, &quot;Flipkart Home Page&quot;)">
+                  </a> <!-- runScenario("Verify category section is present", "Flipkart Home Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify category section is present","Flipkart Home Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Apply brand filter and verify filtered results&quot;, &quot;Flipkart Product Listing Page&quot;)">
+                  </a> <!-- runScenario("Apply brand filter and verify filtered results", "Flipkart Product Listing Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Apply brand filter and verify filtered results","Flipkart Product Listing Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Sort products by Price High to Low&quot;, &quot;Product Sorting Module&quot;)">
+                  </a> <!-- runScenario("Sort products by Price High to Low", "Product Sorting Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Sort products by Price High to Low","Product Sorting Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify empty cart message is displayed&quot;, &quot;Cart Module&quot;)">
+                  </a> <!-- runScenario("Verify empty cart message is displayed", "Cart Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify empty cart message is displayed","Cart Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product count changes after applying filter&quot;, &quot;Flipkart Product Listing Page&quot;)">
+                  </a> <!-- runScenario("Verify product count changes after applying filter", "Flipkart Product Listing Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product count changes after applying filter","Flipkart Product Listing Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate back to Home using Logo&quot;, &quot;Navigation Module&quot;)">
+                  </a> <!-- runScenario("Navigate back to Home using Logo", "Navigation Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate back to Home using Logo","Navigation Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify user can click a product from results&quot;, &quot;Flipkart Search Functionality&quot;)">
+                  </a> <!-- runScenario("Verify user can click a product from results", "Flipkart Search Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify user can click a product from results","Flipkart Search Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate to Electronics category&quot;, &quot;Navigation Module&quot;)">
+                  </a> <!-- runScenario("Navigate to Electronics category", "Navigation Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate to Electronics category","Navigation Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product images are displayed&quot;, &quot;Flipkart Product Details Validation&quot;)">
+                  </a> <!-- runScenario("Verify product images are displayed", "Flipkart Product Details Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product images are displayed","Flipkart Product Details Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product price is displayed&quot;, &quot;Flipkart Product Details Validation&quot;)">
+                  </a> <!-- runScenario("Verify product price is displayed", "Flipkart Product Details Validation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product price is displayed","Flipkart Product Details Validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate to Grocery category&quot;, &quot;Navigation Module&quot;)">
+                  </a> <!-- runScenario("Navigate to Grocery category", "Navigation Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate to Grocery category","Navigation Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify login popup is displayed&quot;, &quot;Flipkart Home Page&quot;)">
+                  </a> <!-- runScenario("Verify login popup is displayed", "Flipkart Home Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify login popup is displayed","Flipkart Home Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify search box accepts input&quot;, &quot;Flipkart Search Functionality&quot;)">
+                  </a> <!-- runScenario("Verify search box accepts input", "Flipkart Search Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify search box accepts input","Flipkart Search Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify banner section is present&quot;, &quot;Flipkart Home Page&quot;)">
+                  </a> <!-- runScenario("Verify banner section is present", "Flipkart Home Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify banner section is present","Flipkart Home Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Remove product from cart&quot;, &quot;Cart Module&quot;)">
+                  </a> <!-- runScenario("Remove product from cart", "Cart Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Remove product from cart","Cart Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Sort products by Price Low to High&quot;, &quot;Product Sorting Module&quot;)">
+                  </a> <!-- runScenario("Sort products by Price Low to High", "Product Sorting Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Sort products by Price Low to High","Product Sorting Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify login popup can be closed&quot;, &quot;Flipkart Home Page&quot;)">
+                  </a> <!-- runScenario("Verify login popup can be closed", "Flipkart Home Page") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify login popup can be closed","Flipkart Home Page")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Flipkart_Suite-class-passed -->
+        </div> <!-- panel Flipkart_Suite -->
+        <div panel-name="test-xml-Flipkart_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\laksh\eclipse-workspace\Flipkart-capstone\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Flipkart Suite&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Cucumber Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;runners.TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Cucumber Tests --&gt;
+&lt;/suite&gt; &lt;!-- Flipkart Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Flipkart_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Flipkart Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Cucumber Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Flipkart_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Flipkart Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Flipkart_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Flipkart Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Flipkart_Suite');
+function tableData_Flipkart_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(35);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'runners.TestRunner')
+data.setCell(0, 3, 58558);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'runners.TestRunner')
+data.setCell(1, 3, 49040);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'runners.TestRunner')
+data.setCell(2, 3, 44643);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'runners.TestRunner')
+data.setCell(3, 3, 41477);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'runners.TestRunner')
+data.setCell(4, 3, 38827);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'runners.TestRunner')
+data.setCell(5, 3, 36536);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'runScenario')
+data.setCell(6, 2, 'runners.TestRunner')
+data.setCell(6, 3, 35274);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'runScenario')
+data.setCell(7, 2, 'runners.TestRunner')
+data.setCell(7, 3, 29864);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'runners.TestRunner')
+data.setCell(8, 3, 29780);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'runScenario')
+data.setCell(9, 2, 'runners.TestRunner')
+data.setCell(9, 3, 29661);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'runScenario')
+data.setCell(10, 2, 'runners.TestRunner')
+data.setCell(10, 3, 29548);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'runners.TestRunner')
+data.setCell(11, 3, 29463);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'runScenario')
+data.setCell(12, 2, 'runners.TestRunner')
+data.setCell(12, 3, 28334);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'runScenario')
+data.setCell(13, 2, 'runners.TestRunner')
+data.setCell(13, 3, 28081);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'runners.TestRunner')
+data.setCell(14, 3, 27950);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'runners.TestRunner')
+data.setCell(15, 3, 23606);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'runScenario')
+data.setCell(16, 2, 'runners.TestRunner')
+data.setCell(16, 3, 19712);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'runScenario')
+data.setCell(17, 2, 'runners.TestRunner')
+data.setCell(17, 3, 19315);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'runScenario')
+data.setCell(18, 2, 'runners.TestRunner')
+data.setCell(18, 3, 17332);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'runScenario')
+data.setCell(19, 2, 'runners.TestRunner')
+data.setCell(19, 3, 15147);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'runScenario')
+data.setCell(20, 2, 'runners.TestRunner')
+data.setCell(20, 3, 14939);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'runScenario')
+data.setCell(21, 2, 'runners.TestRunner')
+data.setCell(21, 3, 14505);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'runScenario')
+data.setCell(22, 2, 'runners.TestRunner')
+data.setCell(22, 3, 14396);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'runScenario')
+data.setCell(23, 2, 'runners.TestRunner')
+data.setCell(23, 3, 14392);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'runScenario')
+data.setCell(24, 2, 'runners.TestRunner')
+data.setCell(24, 3, 12451);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'runScenario')
+data.setCell(25, 2, 'runners.TestRunner')
+data.setCell(25, 3, 11712);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'runScenario')
+data.setCell(26, 2, 'runners.TestRunner')
+data.setCell(26, 3, 11597);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'runScenario')
+data.setCell(27, 2, 'runners.TestRunner')
+data.setCell(27, 3, 10577);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'runScenario')
+data.setCell(28, 2, 'runners.TestRunner')
+data.setCell(28, 3, 10315);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'runScenario')
+data.setCell(29, 2, 'runners.TestRunner')
+data.setCell(29, 3, 10261);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'runScenario')
+data.setCell(30, 2, 'runners.TestRunner')
+data.setCell(30, 3, 10060);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'runScenario')
+data.setCell(31, 2, 'runners.TestRunner')
+data.setCell(31, 3, 9066);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'runScenario')
+data.setCell(32, 2, 'runners.TestRunner')
+data.setCell(32, 3, 6594);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'runScenario')
+data.setCell(33, 2, 'runners.TestRunner')
+data.setCell(33, 3, 6300);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'runScenario')
+data.setCell(34, 2, 'runners.TestRunner')
+data.setCell(34, 3, 6019);
+window.suiteTableData['Flipkart_Suite']= { tableData: data, tableDiv: 'times-div-Flipkart_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 13 minutes</span>
+              <div id="times-div-Flipkart_Suite">
+              </div> <!-- times-div-Flipkart_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Flipkart_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Flipkart Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Flipkart_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Flipkart_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@1da53092)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product is added to cart successfully", "Cart Module")</span>
+                <span class="method-start">839 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify cart item count is updated", "Cart Module")</span>
+                <span class="method-start">42329 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Increase product quantity in cart", "Cart Module")</span>
+                <span class="method-start">77603 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Decrease product quantity in cart", "Cart Module")</span>
+                <span class="method-start">114144 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Remove product from cart", "Cart Module")</span>
+                <span class="method-start">172704 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify empty cart message is displayed", "Cart Module")</span>
+                <span class="method-start">211531 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify Flipkart home page loads successfully", "Flipkart Home Page")</span>
+                <span class="method-start">256175 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify login popup is displayed", "Flipkart Home Page")</span>
+                <span class="method-start">262769 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify login popup can be closed", "Flipkart Home Page")</span>
+                <span class="method-start">277274 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify search box is present on home page", "Flipkart Home Page")</span>
+                <span class="method-start">291673 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify category section is present", "Flipkart Home Page")</span>
+                <span class="method-start">306823 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify banner section is present", "Flipkart Home Page")</span>
+                <span class="method-start">321219 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate to Electronics category", "Navigation Module")</span>
+                <span class="method-start">336160 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate to Grocery category", "Navigation Module")</span>
+                <span class="method-start">355476 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate back to Home using Logo", "Navigation Module")</span>
+                <span class="method-start">372811 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate to Cart page from header", "Navigation Module")</span>
+                <span class="method-start">396421 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Click on a product and navigate to product details page", "Flipkart Product Details Validation")</span>
+                <span class="method-start">416135 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product title is displayed", "Flipkart Product Details Validation")</span>
+                <span class="method-start">427850 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product price is displayed", "Flipkart Product Details Validation")</span>
+                <span class="method-start">439447 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product images are displayed", "Flipkart Product Details Validation")</span>
+                <span class="method-start">449765 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product description section is visible", "Flipkart Product Details Validation")</span>
+                <span class="method-start">459826 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product listing page displays multiple products", "Flipkart Product Listing Page")</span>
+                <span class="method-start">472277 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Apply price filter and verify filtered results", "Flipkart Product Listing Page")</span>
+                <span class="method-start">501825 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Apply brand filter and verify filtered results", "Flipkart Product Listing Page")</span>
+                <span class="method-start">530160 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Clear applied filters and verify results reset", "Flipkart Product Listing Page")</span>
+                <span class="method-start">558112 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product count changes after applying filter", "Flipkart Product Listing Page")</span>
+                <span class="method-start">607152 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify search box accepts input", "Flipkart Search Functionality")</span>
+                <span class="method-start">636935 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify search results page is displayed", "Flipkart Search Functionality")</span>
+                <span class="method-start">647514 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify search results contain searched keyword", "Flipkart Search Functionality")</span>
+                <span class="method-start">657777 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify multiple products are displayed", "Flipkart Search Functionality")</span>
+                <span class="method-start">666845 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify user can click a product from results", "Flipkart Search Functionality")</span>
+                <span class="method-start">673147 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Sort products by Price Low to High", "Product Sorting Module")</span>
+                <span class="method-start">679167 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Sort products by Price High to Low", "Product Sorting Module")</span>
+                <span class="method-start">707249 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Sort products by Popularity", "Product Sorting Module")</span>
+                <span class="method-start">737114 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify sorting reflects correctly in product list", "Product Sorting Module")</span>
+                <span class="method-start">766578 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">796265 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

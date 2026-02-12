@@ -1,0 +1,10 @@
+stepdefinitions\Hooks.class
+runners\TestRunner.class
+stepdefinitions\SortingSteps.class
+stepdefinitions\ProductDetailsSteps.class
+stepdefinitions\ProductListingSteps.class
+stepdefinitions\SearchSteps.class
+stepdefinitions\CartSteps.class
+stepdefinitions\HomeSteps.class
+stepdefinitions\CommonSteps.class
+stepdefinitions\NavigationSteps.class
